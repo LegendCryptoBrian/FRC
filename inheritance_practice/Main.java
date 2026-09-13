@@ -5,8 +5,8 @@ public class Main {
         Margie comp = new Margie();
         comp.team_name = "Name";
         comp.team_num = 676767;
-        comp.hood_angle = 67.67;
-        comp.shooter_speed = 76.76;
+        comp.set_angle(50.25);
+        comp.set_speed(50.25);
         System.out.println(comp.team_name);
     }
 }

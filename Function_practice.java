@@ -2,8 +2,8 @@ public class Function_practice {
     public static void main(String[] args){
         int x = 129834; 
         test(x);
-        int[] Array = {5,7,9,2,1,3,4,5,6,2,4,9,12};
-        int[] Array1 = factorial(Array);
+        long[] Array = {20,7,9,2,1,3,4,5,6,2,4,9,12};
+        long[] Array1 = factorial(Array);
         for(int i = 0; i < Array1.length;i++){
             System.out.println(Array1[i]);
         }
@@ -16,9 +16,9 @@ public class Function_practice {
             System.out.println("False");
         }
     }
-    static int[] factorial(int[] nums){
+    static long[] factorial(long[] nums){
         for(int i = 0; i < nums.length;i++){
-            for(int j = nums[i]-1; j > 0;j--){
+            for(long j = nums[i]-1; j > 0;j--){
                 nums[i] *= j;
             }
             
