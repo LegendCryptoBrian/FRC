@@ -9,4 +9,10 @@ public class Margie extends Robot{
     public void set_angle(double angle){
         hood_angle = angle;
     }
+    public double get_speed(){
+        return(shooter_speed);
+    }
+    public double get_angle(){
+        return(hood_angle);
+    }
 }
